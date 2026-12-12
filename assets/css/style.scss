@@ -1,0 +1,16 @@
+---
+---
+
+@import "jekyll-theme-minimal";
+
+/* The theme pins the sidebar (header) and the footer to the window, so on
+   short screens the footer overlaps the sidebar. Let both flow normally:
+   footer goes right below the sidebar. */
+header {
+  position: static;
+}
+footer {
+  position: static;
+  clear: left;
+  margin-top: 2em;
+}
